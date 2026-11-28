@@ -7,6 +7,10 @@ The project was developed at Poznan University of Technology in 2026 as part of 
 
 The system was implemented using B&R Automation Studio and Structured Text (ST), with an HMI interface for monitoring and operator control.
 
+<p align="center">
+  <img src="images/system-overview.png" width="800" alt="Industrial hall visualization">
+</p>
+
 ## Key Features
 
 - Automatic and manual operating modes
@@ -33,6 +37,43 @@ The control system includes:
 - Operating mode selector
 - STOP input
 - HMI interface
+
+### System Diagram
+
+```mermaid
+flowchart LR
+    subgraph Inputs
+        A[PIR Presence Sensor]
+        B[Ambient Light Sensor]
+        C[Temperature Sensor]
+        D[Mode Selector]
+        E[Manual Control Buttons]
+        F[STOP Input]
+    end
+
+    subgraph Controller
+        G[B&R PLC]
+    end
+
+    subgraph Outputs
+        H[Lighting]
+        I[Fan Speed 1]
+        J[Fan Speed 2]
+    end
+
+    A --> G
+    B --> G
+    C --> G
+    D --> G
+    E --> G
+    F --> G
+
+    G --> H
+    G --> I
+    G --> J
+
+    G <--> K[HMI Interface]
+```
 
 ## Control Logic
 
@@ -78,6 +119,10 @@ The HMI interface provides real-time monitoring of system states, sensor values 
 It also enables manual control and switching between automatic and manual operating modes.
 
 The visualization was accessed using VNC.
+
+<p align="center">
+  <img src="images/hmi-overview.png" width="850" alt="HMI control interface">
+</p>
 
 ## Simulation and Testing
 
