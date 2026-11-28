@@ -139,6 +139,16 @@ The functional tests included:
 - Fan speed interlocking
 - STOP logic operation
 
+
+### Demonstration Video
+
+The video demonstrates the operation of the PLC control
+system, including the HMI interface and control logic.
+
+[![Watch the demonstration](https://img.youtube.com/vi/UJaOZVxxkjs/0.jpg)](https://www.youtube.com/watch?v=UJaOZVxxkjs)
+
+[Watch on YouTube](https://www.youtube.com/watch?v=UJaOZVxxkjs)
+
 ## My Contribution
 
 As part of a two-person engineering team, I was responsible for:
@@ -185,3 +195,12 @@ The project demonstrated automated lighting and ventilation control, manual oper
 | Year | 2026 |
 | Project type | Two-person team project |
 | Status | Completed and tested in simulation |
+
+
+## Documentation
+
+The original technical report includes the system concept,
+component selection, PLC programming, HMI visualization
+and simulation results.
+
+- [Technical report (PDF, Polish)](documentation/project-report.pdf)
