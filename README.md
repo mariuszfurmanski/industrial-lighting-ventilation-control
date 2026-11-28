@@ -149,6 +149,24 @@ system, including the HMI interface and control logic.
 
 [Watch on YouTube](https://www.youtube.com/watch?v=UJaOZVxxkjs)
 
+
+## PLC Source Code
+
+The control logic was implemented in Structured Text (ST)
+using B&R Automation Studio.
+
+The source code includes automatic and manual operating
+modes, lighting hysteresis, off-delay timers, fan speed
+interlocking, STOP logic and HMI signal processing.
+
+- [PLC source code (ST)](plc/main.st)
+
+The published file contains the cyclic control program
+extracted from the original project documentation.
+It does not include the complete Automation Studio
+project configuration.
+
+
 ## My Contribution
 
 As part of a two-person engineering team, I was responsible for:
